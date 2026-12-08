@@ -1,5 +1,12 @@
 # IMA Studio Agent Skills
 
+[![License: MIT](https://img.shields.io/github/license/imastudio-dev/skills?style=flat&color=10B981)](./LICENSE)
+[![GitHub Stars](https://img.shields.io/github/stars/imastudio-dev/skills?style=flat&color=F59E0B)](https://github.com/imastudio-dev/skills/stargazers)
+[![Skills](https://img.shields.io/badge/Skills-28-6366F1?style=flat)](./manifest.json)
+[![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-0EA5E9?style=flat)](https://www.imastudio.com)
+[![Clients](https://img.shields.io/badge/Clients-Claude%20Code%20%7C%20Cursor%20%7C%20Codex%20%7C%20Antigravity-374151?style=flat)](https://www.imastudio.com)
+[![Website](https://img.shields.io/badge/Website-imastudio.com-111827?style=flat)](https://www.imastudio.com)
+
 [English](./README.md) | [简体中文](./README.zh-CN.md) | [繁體中文](./README.zh-TW.md) | [日本語](./README.ja.md) | **한국어** | [Español](./README.es.md)
 
 [IMA Studio](https://www.imastudio.com) MCP 공식 크리에이티브 스킬 모음 — Claude Code, Cursor, Codex, Antigravity 등 Agent Skills 호환 클라이언트에서 이커머스 상품 이미지, 스토리 광고 영상, 슬라이드 덱, 브랜드 디자인, 음악 제작을 프로 수준으로 실행할 수 있습니다.

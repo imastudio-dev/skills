@@ -1,5 +1,12 @@
 # IMA Studio Agent Skills
 
+[![License: MIT](https://img.shields.io/github/license/imastudio-dev/skills?style=flat&color=10B981)](./LICENSE)
+[![GitHub Stars](https://img.shields.io/github/stars/imastudio-dev/skills?style=flat&color=F59E0B)](https://github.com/imastudio-dev/skills/stargazers)
+[![Skills](https://img.shields.io/badge/Skills-28-6366F1?style=flat)](./manifest.json)
+[![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-0EA5E9?style=flat)](https://www.imastudio.com)
+[![Clients](https://img.shields.io/badge/Clients-Claude%20Code%20%7C%20Cursor%20%7C%20Codex%20%7C%20Antigravity-374151?style=flat)](https://www.imastudio.com)
+[![Website](https://img.shields.io/badge/Website-imastudio.com-111827?style=flat)](https://www.imastudio.com)
+
 [English](./README.md) | [简体中文](./README.zh-CN.md) | **繁體中文** | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Español](./README.es.md)
 
 [IMA Studio](https://www.imastudio.com) MCP 官方創作技能庫 —— 相容 Claude Code、Cursor、Codex、Antigravity 及所有支援 Agent Skills 標準的用戶端，讓你的本機 Agent 具備專業電商視覺、劇情與帶貨短片、藝術簡報、品牌設計與 AI 音樂創作能力。

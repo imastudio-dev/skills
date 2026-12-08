@@ -1,5 +1,12 @@
 # IMA Studio Agent Skills
 
+[![License: MIT](https://img.shields.io/github/license/imastudio-dev/skills?style=flat&color=10B981)](./LICENSE)
+[![GitHub Stars](https://img.shields.io/github/stars/imastudio-dev/skills?style=flat&color=F59E0B)](https://github.com/imastudio-dev/skills/stargazers)
+[![Skills](https://img.shields.io/badge/Skills-28-6366F1?style=flat)](./manifest.json)
+[![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-0EA5E9?style=flat)](https://www.imastudio.com)
+[![Clients](https://img.shields.io/badge/Clients-Claude%20Code%20%7C%20Cursor%20%7C%20Codex%20%7C%20Antigravity-374151?style=flat)](https://www.imastudio.com)
+[![Website](https://img.shields.io/badge/Website-imastudio.com-111827?style=flat)](https://www.imastudio.com)
+
 [English](./README.md) | [简体中文](./README.zh-CN.md) | [繁體中文](./README.zh-TW.md) | **日本語** | [한국어](./README.ko.md) | [Español](./README.es.md)
 
 [IMA Studio](https://www.imastudio.com) MCP 公式クリエイティブスキル集 —— Claude Code、Cursor、Codex、Antigravity など Agent Skills 対応クライアントで、EC 商品画像、ストーリー広告動画、スライド資料、ブランドデザイン、音楽制作をプロ品質で実行できます。
