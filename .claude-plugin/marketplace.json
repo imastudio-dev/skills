@@ -1,0 +1,63 @@
+{
+  "name": "imastudio-skills",
+  "owner": {
+    "name": "IMA Studio"
+  },
+  "metadata": {
+    "description": "Official creative skills for IMA Studio MCP (product ads, e-commerce visuals, slide decks, social cards, and audio).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ima-studio-core",
+      "description": "IMA Studio MCP entry skill plus featured creative skills.",
+      "source": "./",
+      "skills": [
+        "./skills/ima-mcp",
+        "./skills/product-to-video",
+        "./skills/dramatic-product-ad",
+        "./skills/ugc-product-image",
+        "./skills/ecommerce-poster",
+        "./skills/product-scene",
+        "./skills/slide-deck",
+        "./skills/social-card-series",
+        "./skills/suno-music-creator"
+      ]
+    },
+    {
+      "name": "ima-studio-all",
+      "description": "All official IMA Studio creative skills.",
+      "source": "./",
+      "skills": [
+        "./skills/ima-mcp",
+        "./skills/product-to-video",
+        "./skills/dramatic-product-ad",
+        "./skills/viral-video-replication",
+        "./skills/viral-ad-analysis",
+        "./skills/style-hook-video",
+        "./skills/minimalist-product-tvc",
+        "./skills/collage-stop-motion-director",
+        "./skills/ugc-product-image",
+        "./skills/ecommerce-poster",
+        "./skills/product-scene",
+        "./skills/amazon-detail-image",
+        "./skills/product-detail-page",
+        "./skills/ecom-image-ads",
+        "./skills/model-tryon",
+        "./skills/fixed-scene-multi-sku-lifestyle",
+        "./skills/virtual-human-generator",
+        "./skills/slide-deck",
+        "./skills/social-card-series",
+        "./skills/infographic-creator",
+        "./skills/article-cover-creator",
+        "./skills/logo-design",
+        "./skills/brand-logo-mockup",
+        "./skills/interior-room-designer",
+        "./skills/tshirt-prompt-production",
+        "./skills/suno-music-creator",
+        "./skills/imastudio-real-estate-social",
+        "./skills/tvc-ai-director-universal"
+      ]
+    }
+  ]
+}

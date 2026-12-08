@@ -1,0 +1,748 @@
+{
+  "schemaVersion": 2,
+  "source": "imarc_lite_skills",
+  "locale": "en",
+  "repo": "imastudio-dev/skills",
+  "locales": [
+    "en",
+    "zh-CN",
+    "zh-TW",
+    "ja",
+    "ko",
+    "es"
+  ],
+  "generatedAt": "2026-12-03T09:20:22.858Z",
+  "baseSkill": "ima-mcp",
+  "skillCount": 27,
+  "skills": [
+    {
+      "slug": "product-to-video",
+      "category": "video",
+      "featured": true,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Product to UGC Video",
+        "zh-CN": "商品一键成片",
+        "zh-TW": "商品一鍵成片",
+        "ja": "商品画像から UGC 動画生成",
+        "ko": "상품 이미지 UGC 영상 제작",
+        "es": "Producto a Video UGC"
+      },
+      "description": {
+        "en": "Turn product images or links into conversion-focused 4–30s UGC and e-commerce promotional videos with Seedance 2.5.",
+        "zh-CN": "基于商品图或卖点，一键策划并生成 4–30 秒 Seedance 2.5 带货与 UGC 推广短视频。",
+        "zh-TW": "依據商品圖或賣點，一鍵企劃並生成 4–30 秒 Seedance 2.5 帶貨與 UGC 推廣短片。",
+        "ja": "商品画像や訴求ポイントから、Seedance 2.5 で 4〜30 秒のコンバージョン重視 UGC・EC 販促動画を企画・生成します。",
+        "ko": "상품 이미지와 셀링 포인트를 바탕으로 Seedance 2.5 기반 4~30초 전환 중심 UGC·이커머스 홍보 영상을 제작합니다.",
+        "es": "Convierte imágenes o enlaces de productos en videos UGC y promocionales de 4–30 s orientados a conversión con Seedance 2.5."
+      },
+      "referenceCount": 30,
+      "requiredReferenceCount": 3,
+      "path": "skills/product-to-video",
+      "updatedAt": "2026-12-03T05:45:25.891Z"
+    },
+    {
+      "slug": "dramatic-product-ad",
+      "category": "video",
+      "featured": true,
+      "version": "v2",
+      "locale": "en",
+      "name": {
+        "en": "Dramatic Story Product Ad",
+        "zh-CN": "剧情产品广告",
+        "zh-TW": "劇情產品廣告",
+        "ja": "ストーリー型商品コマーシャル",
+        "ko": "스토리텔링 제품 광고",
+        "es": "Anuncio de Producto con Historia"
+      },
+      "description": {
+        "en": "Direct high-retention 30s story-driven product commercials with hooks, plot twists, and cinematic Seedance 2.5 prompts.",
+        "zh-CN": "打造强反转、高完播的 30 秒剧情带货广告，覆盖开场 Hook、叙事结构与 Seedance 2.5 分镜提示词。",
+        "zh-TW": "打造強反轉、高完播率的 30 秒劇情帶貨廣告，涵蓋開場 Hook、敘事結構與 Seedance 2.5 分鏡提示詞。",
+        "ja": "冒頭フックやどんでん返しを備えた高視聴維持率の 30 秒ストーリー広告を、Seedance 2.5 向けシネマティック設計で制作します。",
+        "ko": "강력한 오프닝 훅과 반전을 갖춘 30초 스토리형 제품 광고를 Seedance 2.5 시네마틱 프롬프트로 연출합니다.",
+        "es": "Dirige comerciales narrativos de 30 s de alta retención con ganchos, giros de trama y prompts cinematográficos para Seedance 2.5."
+      },
+      "referenceCount": 0,
+      "requiredReferenceCount": 0,
+      "path": "skills/dramatic-product-ad",
+      "updatedAt": "2026-12-03T09:05:09.037Z"
+    },
+    {
+      "slug": "viral-video-replication",
+      "category": "video",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Viral Video Replication",
+        "zh-CN": "爆款视频复刻",
+        "zh-TW": "爆款影片復刻",
+        "ja": "バズ動画の忠実リメイク",
+        "ko": "바이럴 영상 리메이크",
+        "es": "Replicación de Videos Virales"
+      },
+      "description": {
+        "en": "Deconstruct a reference viral video and recreate it for your own product while preserving pacing and visual structure.",
+        "zh-CN": "拆解参考爆款视频的节奏与镜头语言，高保真复刻并适配到自家商品。",
+        "zh-TW": "拆解參考爆款影片的節奏與鏡頭語言，高保真復刻並適配至自家商品。",
+        "ja": "参考となるバズ動画のテンポやカメラワークを分解し、構成を保ったまま自社商品向けに忠実にリメイクします。",
+        "ko": "레퍼런스 바이럴 영상의 리듬과 컷 구성을 분해해 원래 구조를 유지하면서 내 상품에 맞게 리메이크합니다.",
+        "es": "Descompone un video viral de referencia y recréalo para tu producto preservando el ritmo y la estructura visual."
+      },
+      "referenceCount": 12,
+      "requiredReferenceCount": 3,
+      "path": "skills/viral-video-replication",
+      "updatedAt": "2026-12-03T05:42:53.389Z"
+    },
+    {
+      "slug": "viral-ad-analysis",
+      "category": "video",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Viral Ad Analysis",
+        "zh-CN": "爆款广告分析",
+        "zh-TW": "爆款廣告分析",
+        "ja": "ヒット広告の 14 軸分解・分析",
+        "ko": "바이럴 광고 14차원 분석",
+        "es": "Análisis de Anuncios Virales"
+      },
+      "description": {
+        "en": "Analyze winning ad creatives across 14 dimensions and translate insights into actionable remake scripts and videos.",
+        "zh-CN": "从 14 个维度深度拆解爆款广告视频，输出可直接落地的改写脚本与生成方案。",
+        "zh-TW": "從 14 個維度深度拆解爆款廣告影片，輸出可直接落地的改寫腳本與生成方案。",
+        "ja": "勝ちパターン広告を 14 の観点から徹底分析し、すぐに制作へ活かせるリメイク台本と動画生成案に変換します。",
+        "ko": "성공한 광고 크리에이티브를 14가지 차원으로 심층 분석하고 바로 실행 가능한 리메이크 스크립트와 영상으로 전환합니다.",
+        "es": "Analiza creatividades publicitarias ganadoras en 14 dimensiones y convierte los hallazgos en guiones y videos listos para producir."
+      },
+      "referenceCount": 21,
+      "requiredReferenceCount": 2,
+      "path": "skills/viral-ad-analysis",
+      "updatedAt": "2026-12-03T05:43:22.979Z"
+    },
+    {
+      "slug": "style-hook-video",
+      "category": "video",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Style Hook Video",
+        "zh-CN": "风格 Hook 视频",
+        "zh-TW": "風格 Hook 影片",
+        "ja": "スタイル特化フック動画",
+        "ko": "스타일 훅 비디오",
+        "es": "Video Hook Estilizado"
+      },
+      "description": {
+        "en": "Create scroll-stopping stylized opening hooks in collage, hand-drawn, papercraft, and risograph aesthetics.",
+        "zh-CN": "制作拼贴、手绘、纸艺定格、孔版套印等高辨识度视觉风格的前三秒吸睛 Hook 短片。",
+        "zh-TW": "製作拼貼、手繪、紙藝定格、孔版套印等高辨識度視覺風格的前三秒吸睛 Hook 短片。",
+        "ja": "コラージュ、手描き、ペーパークラフト、リソグラフなど目を引く独自スタイルで冒頭フック短尺動画を制作します。",
+        "ko": "콜라주, 핸드드로잉, 페이퍼크래프트, 리소그래프 스타일로 스크롤을 멈추는 초반 3초 훅 영상을 제작합니다.",
+        "es": "Crea ganchos iniciales que detienen el scroll con estética de collage, dibujo a mano, papercraft y risografía."
+      },
+      "referenceCount": 4,
+      "requiredReferenceCount": 0,
+      "path": "skills/style-hook-video",
+      "updatedAt": "2026-12-03T05:44:37.865Z"
+    },
+    {
+      "slug": "minimalist-product-tvc",
+      "category": "video",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Minimalist Product TVC",
+        "zh-CN": "极简产品广告片",
+        "zh-TW": "極簡產品廣告片",
+        "ja": "ミニマル商品 TVC",
+        "ko": "미니멀 제품 TVC",
+        "es": "TVC Minimalista de Producto"
+      },
+      "description": {
+        "en": "Produce clean, luxury studio-grade minimalist product commercials with controlled lighting and camera motion.",
+        "zh-CN": "生成高级感棚拍极简产品 TVC，强调精准布光、质感特写与克制运镜。",
+        "zh-TW": "生成高級感棚拍極簡產品 TVC，強調精準佈光、質感特寫與克制運鏡。",
+        "ja": "洗練されたライティングと繊細なカメラワークで、ラグジュアリーなスタジオ品質のミニマル商品 CM を制作します。",
+        "ko": "정교한 조명과 절제된 카메라 무빙으로 럭셔리 스튜디오급 미니멀 제품 광고 영상을 제작합니다.",
+        "es": "Produce comerciales minimalistas de producto con calidad de estudio, iluminación controlada y movimientos de cámara precisos."
+      },
+      "referenceCount": 0,
+      "requiredReferenceCount": 0,
+      "path": "skills/minimalist-product-tvc",
+      "updatedAt": "2026-12-03T05:44:09.114Z"
+    },
+    {
+      "slug": "collage-stop-motion-director",
+      "category": "video",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Collage Stop-Motion Director",
+        "zh-CN": "拼贴定格动画",
+        "zh-TW": "拼貼定格動畫",
+        "ja": "コラージュ・ストップモーション監督",
+        "ko": "콜라주 스톱모션 디렉터",
+        "es": "Director de Collage Stop-Motion"
+      },
+      "description": {
+        "en": "Direct playful mixed-media collage and stop-motion product animations with tactile rhythm.",
+        "zh-CN": "策划并生成富有手工质感与节奏感的混合媒介拼贴定格动画短片。",
+        "zh-TW": "企劃並生成富有手工質感與節奏感的混合媒介拼貼定格動畫短片。",
+        "ja": "クラフト感あふれるミクストメディア・コラージュと軽快なリズムのストップモーション商品アニメを演出します。",
+        "ko": "수공예 질감과 경쾌한 리듬이 살아있는 믹스드미디어 콜라주 스톱모션 상품 애니메이션을 연출합니다.",
+        "es": "Dirige animaciones de producto en collage de técnica mixta y stop-motion con ritmo táctil y lúdico."
+      },
+      "referenceCount": 0,
+      "requiredReferenceCount": 0,
+      "path": "skills/collage-stop-motion-director",
+      "updatedAt": "2026-12-03T05:42:25.486Z"
+    },
+    {
+      "slug": "ugc-product-image",
+      "category": "ecommerce",
+      "featured": true,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "UGC Product Scene Images",
+        "zh-CN": "UGC 场景商品图",
+        "zh-TW": "UGC 場景商品圖",
+        "ja": "UGC リアル生活シーン商品画像",
+        "ko": "UGC 라이프스타일 상품 이미지",
+        "es": "Imágenes UGC de Producto"
+      },
+      "description": {
+        "en": "Generate authentic phone-camera UGC product photos in real-life settings while locking product truth and packaging.",
+        "zh-CN": "严格锁定商品外观与包装细节，生成真实手机原相机质感的日常 UGC 种草商品图。",
+        "zh-TW": "嚴格鎖定商品外觀與包裝細節，生成真實手機原相機質感的日常 UGC 種草商品圖。",
+        "ja": "商品の外観・パッケージ表記を厳密に保持しながら、スマホ撮影風のリアルな日常 UGC 商品写真を生成します。",
+        "ko": "상품 외형과 패키지를 정확히 유지하면서 실제 스마트폰으로 촬영한 듯한 자연스러운 UGC 상품 사진을 생성합니다.",
+        "es": "Genera fotos UGC auténticas estilo cámara de móvil en entornos cotidianos manteniendo intacto el producto y su empaque."
+      },
+      "referenceCount": 6,
+      "requiredReferenceCount": 1,
+      "path": "skills/ugc-product-image",
+      "updatedAt": "2026-12-03T05:45:46.844Z"
+    },
+    {
+      "slug": "ecommerce-poster",
+      "category": "ecommerce",
+      "featured": true,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "E-Commerce Promotional Posters",
+        "zh-CN": "电商营销海报",
+        "zh-TW": "電商行銷海報",
+        "ja": "EC 販促キャンペーンポスター",
+        "ko": "이커머스 프로모션 포스터",
+        "es": "Pósters Promocionales de E-Commerce"
+      },
+      "description": {
+        "en": "Design high-converting e-commerce campaign posters with structured typography, color systems, and platform safe zones.",
+        "zh-CN": "结合配色体系、版式层级与平台安全区规范，生成高转化电商大促与活动海报。",
+        "zh-TW": "結合配色體系、版式層級與平台安全區規範，生成高轉化電商大促與活動海報。",
+        "ja": "配色設計・タイポグラフィ階層・各プラットフォームのセーフゾーンを踏まえた高転換 EC キャンペーンポスターを作成します。",
+        "ko": "배색 시스템, 타이포그래피 위계, 플랫폼 안전 영역을 반영한 고전환 이커머스 프로모션 포스터를 디자인합니다.",
+        "es": "Diseña pósters de campañas de e-commerce de alta conversión con tipografía estructurada, sistemas de color y zonas seguras."
+      },
+      "referenceCount": 23,
+      "requiredReferenceCount": 3,
+      "path": "skills/ecommerce-poster",
+      "updatedAt": "2026-12-03T05:43:10.847Z"
+    },
+    {
+      "slug": "product-scene",
+      "category": "ecommerce",
+      "featured": true,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Product Lifestyle Scenes",
+        "zh-CN": "商品场景图",
+        "zh-TW": "商品場景圖",
+        "ja": "商品ライフスタイルシーン撮影",
+        "ko": "상품 라이프스타일 씬 이미지",
+        "es": "Escenas Lifestyle de Producto"
+      },
+      "description": {
+        "en": "Place your product into tailored lifestyle photography scenes matched to category aesthetics and buyer intent.",
+        "zh-CN": "按商品品类与购买动机定制真实生活方式摄影场景，保持产品主体完整性。",
+        "zh-TW": "依商品品類與購買動機客製真實生活方式攝影場景，保持產品主體完整性。",
+        "ja": "商品カテゴリと購買動機に合わせた自然なライフスタイル撮影シーンへ商品を配置し、形状の忠実度を保ちます。",
+        "ko": "상품 카테고리와 구매 동기에 맞춘 라이프스타일 촬영 장면에 제품을 자연스럽게 배치합니다.",
+        "es": "Coloca tu producto en escenas fotográficas lifestyle adaptadas a la estética de su categoría y a la intención de compra."
+      },
+      "referenceCount": 22,
+      "requiredReferenceCount": 2,
+      "path": "skills/product-scene",
+      "updatedAt": "2026-12-03T05:42:00.637Z"
+    },
+    {
+      "slug": "amazon-detail-image",
+      "category": "ecommerce",
+      "featured": false,
+      "version": "v2",
+      "locale": "en",
+      "name": {
+        "en": "Amazon A+ Product Detail",
+        "zh-CN": "亚马逊详情图",
+        "zh-TW": "Amazon A+ 詳情圖",
+        "ja": "Amazon 商品画像・A+ コンテンツ",
+        "ko": "아마존 A+ 상세페이지 이미지",
+        "es": "Imágenes Amazon A+ y Listing"
+      },
+      "description": {
+        "en": "Build compliant Amazon listing sets and A+ detail modules covering hero shots, callouts, and comparison visuals.",
+        "zh-CN": "遵循亚马逊平台规范，一站式规划并生成主图、卖点拆解图与 A+ 详情页套图。",
+        "zh-TW": "遵循 Amazon 平台規範，一站式規劃並生成主圖、賣點拆解圖與 A+ 詳情頁套圖。",
+        "ja": "Amazon 規約に準拠したメイン画像・訴求コールアウト・比較モジュールなどの A+ 商品画像セットを一貫制作します。",
+        "ko": "아마존 가이드라인에 맞춘 메인 컷, 특장점 콜아웃, 비교 모듈 등 리스팅 및 A+ 상세 이미지 세트를 제작합니다.",
+        "es": "Crea sets de listing y módulos A+ conformes con Amazon, incluyendo foto principal, destacados y comparativas."
+      },
+      "referenceCount": 23,
+      "requiredReferenceCount": 3,
+      "path": "skills/amazon-detail-image",
+      "updatedAt": "2026-12-02T08:31:51.160Z"
+    },
+    {
+      "slug": "product-detail-page",
+      "category": "ecommerce",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Product Detail Page Visuals",
+        "zh-CN": "商品详情页",
+        "zh-TW": "商品詳情頁",
+        "ja": "EC 商品詳細ページ（LP）ビジュアル",
+        "ko": "상품 상세페이지 비주얼 세트",
+        "es": "Visuales para Página de Producto"
+      },
+      "description": {
+        "en": "Plan and generate complete multi-module e-commerce detail page visual sets from product analysis to final renders.",
+        "zh-CN": "从卖点提炼到分屏排版，生成完整的电商商品详情页视觉套图。",
+        "zh-TW": "從賣點提煉到分屏排版，生成完整的電商商品詳情頁視覺套圖。",
+        "ja": "商品分析・訴求設計から複数モジュールのレイアウト・書き出しまで、EC 詳細ページ一式を計画・生成します。",
+        "ko": "상품 분석부터 모듈별 구성과 최종 렌더링까지 완성도 높은 이커머스 상세페이지 비주얼 세트를 생성합니다.",
+        "es": "Planifica y genera sets visuales completos multimódulo para páginas de detalle de producto, desde el análisis hasta el render final."
+      },
+      "referenceCount": 27,
+      "requiredReferenceCount": 3,
+      "path": "skills/product-detail-page",
+      "updatedAt": "2026-12-03T05:43:48.257Z"
+    },
+    {
+      "slug": "ecom-image-ads",
+      "category": "ecommerce",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "E-Commerce Static Image Ads",
+        "zh-CN": "电商投放广告图",
+        "zh-TW": "電商投放廣告圖",
+        "ja": "EC 運用型静止画バナー広告",
+        "ko": "이커머스 퍼포먼스 배너 광고",
+        "es": "Anuncios Estáticos de E-Commerce"
+      },
+      "description": {
+        "en": "Produce performance-driven static ad creatives for Meta, TikTok, and display feeds with clear value props and CTAs.",
+        "zh-CN": "面向信息流与社交广告投放，生成卖点清晰、带明确 CTA 引导的高点击静态广告图。",
+        "zh-TW": "面向資訊流與社群廣告投放，生成賣點清晰、帶明確 CTA 引導的高點擊靜態廣告圖。",
+        "ja": "Meta・TikTok・ディスプレイ広告向けに、明確な価値訴求と CTA を備えた成果重視の静止画クリエイティブを制作します。",
+        "ko": "Meta·TikTok·디스플레이 피드용으로 명확한 가치 제안과 CTA를 담은 고효율 정적 광고 소재를 제작합니다.",
+        "es": "Produce creatividades estáticas de rendimiento para Meta, TikTok y display con propuestas de valor y CTAs claros."
+      },
+      "referenceCount": 10,
+      "requiredReferenceCount": 1,
+      "path": "skills/ecom-image-ads",
+      "updatedAt": "2026-12-03T05:45:50.852Z"
+    },
+    {
+      "slug": "model-tryon",
+      "category": "ecommerce",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "AI Model Try-On",
+        "zh-CN": "模特试衣",
+        "zh-TW": "AI 模特兒試穿",
+        "ja": "AI モデル着せ替え・試着ルック",
+        "ko": "AI 모델 가상 피팅",
+        "es": "Prueba Virtual con Modelos IA"
+      },
+      "description": {
+        "en": "Generate realistic apparel try-on lookbooks with consistent garment fit, fabric texture, and multi-angle shot coverage.",
+        "zh-CN": "高保真还原服装版型与面料质感，生成多角度、风格统一的 AI 模特试衣大片。",
+        "zh-TW": "高保真還原服裝版型與布料質感，生成多角度、風格統一的 AI 模特兒試穿大片。",
+        "ja": "シルエットや生地の質感を忠実に再現し、マルチアングルで統一感のあるアパレル試着ルックブックを生成します。",
+        "ko": "의류 핏과 원단 질감을 사실적으로 유지하면서 다양한 각도의 일관된 AI 모델 피팅 룩북을 생성합니다.",
+        "es": "Genera lookbooks realistas de prueba de prendas con ajuste fiel, textura de tela y cobertura multiángulo."
+      },
+      "referenceCount": 20,
+      "requiredReferenceCount": 3,
+      "path": "skills/model-tryon",
+      "updatedAt": "2026-12-03T05:44:37.520Z"
+    },
+    {
+      "slug": "fixed-scene-multi-sku-lifestyle",
+      "category": "ecommerce",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Fixed-Scene Multi-SKU Images",
+        "zh-CN": "固定场景多 SKU 商品图",
+        "zh-TW": "固定場景多 SKU 商品圖",
+        "ja": "同一シーン多 SKU 一括商品画像",
+        "ko": "고정 씬 멀티 SKU 상품 이미지",
+        "es": "Imágenes Multi-SKU en Escena Fija"
+      },
+      "description": {
+        "en": "Render multiple SKUs or colorways inside the exact same room or studio setup for cohesive storefront catalogs.",
+        "zh-CN": "在完全一致的空间与布光环境中批量生成多 SKU / 多花色商品图，保持店铺视觉统一。",
+        "zh-TW": "在完全一致的空間與佈光環境中批次生成多 SKU / 多花色商品圖，維持店鋪視覺統一。",
+        "ja": "まったく同じ空間・ライティング条件で複数 SKU やカラバリを展開し、統一感のあるストアカタログを作成します。",
+        "ko": "동일한 공간과 조명 세팅 안에서 여러 SKU·컬러 옵션을 일관되게 렌더링해 통일감 있는 카탈로그를 구축합니다.",
+        "es": "Renderiza múltiples SKUs o colores exactamente en el mismo espacio e iluminación para catálogos coherentes."
+      },
+      "referenceCount": 2,
+      "requiredReferenceCount": 0,
+      "path": "skills/fixed-scene-multi-sku-lifestyle",
+      "updatedAt": "2026-12-03T05:42:51.131Z"
+    },
+    {
+      "slug": "virtual-human-generator",
+      "category": "ecommerce",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Virtual Human & Digital Identity",
+        "zh-CN": "虚拟人像生成",
+        "zh-TW": "虛擬人像生成",
+        "ja": "バーチャルヒューマン・デジタル人物生成",
+        "ko": "버추얼 휴먼 및 디지털 인물 생성",
+        "es": "Humanos Virtuales e Identidad Digital"
+      },
+      "description": {
+        "en": "Design consistent virtual spokespeople, UGC creators, and brand models with fine-grained facial and styling control.",
+        "zh-CN": "精细控制五官、光影与行业角色设定，打造高一致性的虚拟主播、UGC 达人与品牌模特。",
+        "zh-TW": "精細控制五官、光影與產業角色設定，打造高一致性的虛擬主播、UGC 達人與品牌模特兒。",
+        "ja": "顔立ち・光影・業界ロールを細かく制御し、一貫性の高いバーチャルアンバサダーや UGC クリエイターを設計します。",
+        "ko": "이목구비, 조명, 업종별 페르소나를 정교하게 제어해 일관된 가상 모델·UGC 크리에이터를 제작합니다.",
+        "es": "Diseña portavoces virtuales, creadores UGC y modelos de marca consistentes con control detallado facial y de estilo."
+      },
+      "referenceCount": 42,
+      "requiredReferenceCount": 3,
+      "path": "skills/virtual-human-generator",
+      "updatedAt": "2026-12-03T05:46:44.872Z"
+    },
+    {
+      "slug": "slide-deck",
+      "category": "content",
+      "featured": true,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "AI Art-Directed Slide Deck",
+        "zh-CN": "AI 艺术风格幻灯片",
+        "zh-TW": "AI 藝術風格簡報",
+        "ja": "AI アートディレクション・スライド制作",
+        "ko": "AI 아트 디렉션 슬라이드 덱",
+        "es": "Presentaciones con Dirección de Arte IA"
+      },
+      "description": {
+        "en": "Turn outlines or articles into visually cohesive slide decks across 17 curated art styles and layout systems.",
+        "zh-CN": "将大纲或文章转化为风格统一的演示幻灯片，内置 17 种艺术预设与多维版式体系。",
+        "zh-TW": "將大綱或文章轉化為風格統一的簡報投影片，內建 17 種藝術預設與多維版式體系。",
+        "ja": "アウトラインや記事から、17 種の厳選アートスタイルとレイアウト体系で統一感あるプレゼン資料を生成します。",
+        "ko": "개요나 아티클을 17가지 엄선된 아트 스타일과 레이아웃 시스템으로 통일감 있는 슬라이드 덱으로 변환합니다.",
+        "es": "Convierte esquemas o artículos en presentaciones visualmente coherentes con 17 estilos artísticos y sistemas de diseño."
+      },
+      "referenceCount": 28,
+      "requiredReferenceCount": 0,
+      "path": "skills/slide-deck",
+      "updatedAt": "2026-12-03T05:44:53.182Z"
+    },
+    {
+      "slug": "social-card-series",
+      "category": "content",
+      "featured": true,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Social Card Series Creator",
+        "zh-CN": "小红书图卡系列",
+        "zh-TW": "社群圖卡系列製作",
+        "ja": "SNS カルーセル図解カードシリーズ",
+        "ko": "소셜 카드뉴스 시리즈 제작",
+        "es": "Creador de Carruseles y Tarjetas Sociales"
+      },
+      "description": {
+        "en": "Generate cohesive multi-card carousel graphics for social media with consistent typography, palettes, and layout grids.",
+        "zh-CN": "生成风格与版式高度一致的多图轮播图卡系列，覆盖 12 种视觉风格与 8 种版式。",
+        "zh-TW": "生成風格與版式高度一致的多圖輪播圖卡系列，涵蓋 12 種視覺風格與 8 種版式。",
+        "ja": "12 種のスタイルと 8 種のレイアウトで、配色や書体が統一された SNS 向け複数枚カルーセル図解カードを生成します。",
+        "ko": "12가지 비주얼 스타일과 8가지 레이아웃으로 타이포그래피와 배색이 통일된 멀티 카드뉴스 시리즈를 생성합니다.",
+        "es": "Genera carruseles gráficos multicarta para redes sociales con tipografía, paletas y retículas totalmente coherentes."
+      },
+      "referenceCount": 4,
+      "requiredReferenceCount": 0,
+      "path": "skills/social-card-series",
+      "updatedAt": "2026-12-03T05:42:04.654Z"
+    },
+    {
+      "slug": "infographic-creator",
+      "category": "content",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Content Operations Infographic",
+        "zh-CN": "信息图生成",
+        "zh-TW": "資訊圖表生成",
+        "ja": "コンテンツ運用インフォグラフィック",
+        "ko": "콘텐츠 운영 인포그래픽",
+        "es": "Infografías para Operación de Contenido"
+      },
+      "description": {
+        "en": "Distill complex workflows, comparisons, and data into clean, fact-checked editorial infographics.",
+        "zh-CN": "将复杂流程、对比与知识要点提炼为结构清晰、严格遵循事实边界的运营信息图。",
+        "zh-TW": "將複雜流程、對比與知識要點提煉為結構清晰、嚴格遵循事實邊界的營運資訊圖表。",
+        "ja": "複雑な手順・比較・データ要点を、事実整合性を守った見やすいエディトリアル・インフォグラフィックに整理します。",
+        "ko": "복잡한 워크플로우, 비교표, 핵심 데이터를 사실 검증된 깔끔한 에디토리얼 인포그래픽으로 시각화합니다.",
+        "es": "Condensa flujos complejos, comparativas y datos en infografías editoriales limpias y verificadas."
+      },
+      "referenceCount": 5,
+      "requiredReferenceCount": 0,
+      "path": "skills/infographic-creator",
+      "updatedAt": "2026-12-03T05:42:07.915Z"
+    },
+    {
+      "slug": "article-cover-creator",
+      "category": "content",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Article & Feature Cover Creator",
+        "zh-CN": "文章与专题封面",
+        "zh-TW": "文章與專題封面",
+        "ja": "記事・特集カバー画像制作",
+        "ko": "아티클 및 피처 커버 제작",
+        "es": "Creador de Portadas de Artículos"
+      },
+      "description": {
+        "en": "Design editorial covers for blogs, newsletters, and feature articles across 20 named visual style cards.",
+        "zh-CN": "面向公众号、博客与专题页，提供 20 种命名风格卡与六维设计体系的封面生成方案。",
+        "zh-TW": "面向部落格、電子報與專題頁，提供 20 種命名風格卡與六維設計體系的封面生成方案。",
+        "ja": "ブログ・ニュースレター・特集記事向けに、20 種のスタイルカードと 6 軸設計で洗練されたカバー画像を制作します。",
+        "ko": "블로그, 뉴스레터, 특집 기사를 위해 20가지 네임드 스타일 카드로 세련된 에디토리얼 커버를 디자인합니다.",
+        "es": "Diseña portadas editoriales para blogs, newsletters y reportajes con 20 tarjetas de estilo visual."
+      },
+      "referenceCount": 4,
+      "requiredReferenceCount": 0,
+      "path": "skills/article-cover-creator",
+      "updatedAt": "2026-12-03T05:41:24.556Z"
+    },
+    {
+      "slug": "logo-design",
+      "category": "design",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Logo Design",
+        "zh-CN": "Logo 设计",
+        "zh-TW": "Logo 設計",
+        "ja": "ロゴデザイン",
+        "ko": "로고 디자인",
+        "es": "Diseño de Logotipos"
+      },
+      "description": {
+        "en": "Explore clean, memorable brand marks, wordmarks, and icon concepts with clear visual identity direction.",
+        "zh-CN": "围绕品牌定位探索简洁、高辨识度的图形标志、字标与视觉识别方案。",
+        "zh-TW": "圍繞品牌定位探索簡潔、高辨識度的圖形標誌、字標與視覺識別方案。",
+        "ja": "ブランド方針に沿って、シンプルで記憶に残るシンボルマーク・ワードマーク・アイコン案を提案・生成します。",
+        "ko": "브랜드 아이덴티티 방향에 맞춰 간결하고 기억에 남는 심볼, 워드마크, 아이콘 콘셉트를 설계합니다.",
+        "es": "Explora isotipos, logotipos e íconos limpios y memorables con una dirección clara de identidad visual."
+      },
+      "referenceCount": 0,
+      "requiredReferenceCount": 0,
+      "path": "skills/logo-design",
+      "updatedAt": "2026-12-03T05:42:27.500Z"
+    },
+    {
+      "slug": "brand-logo-mockup",
+      "category": "design",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Brand Packaging & Mockups",
+        "zh-CN": "品牌包装设计",
+        "zh-TW": "品牌包裝設計",
+        "ja": "ブランドパッケージ・モックアップ",
+        "ko": "브랜드 패키징 및 목업 디자인",
+        "es": "Packaging y Mockups de Marca"
+      },
+      "description": {
+        "en": "Apply brand logos and visual identities onto realistic packaging, stationery, and merchandise mockups.",
+        "zh-CN": "将品牌 Logo 与视觉元素自然延展至包装盒、周边与物料样机展示图。",
+        "zh-TW": "將品牌 Logo 與視覺元素自然延展至包裝盒、周邊與物料樣機展示圖。",
+        "ja": "ブランドロゴや VI をパッケージ箱・ステーショナリー・グッズのリアルなモックアップへ自然に展開します。",
+        "ko": "브랜드 로고와 비주얼 아이덴티티를 패키지 박스, 스테이셔너리, 굿즈 목업에 자연스럽게 적용합니다.",
+        "es": "Aplica logotipos e identidades visuales en mockups realistas de empaques, papelería y mercancía."
+      },
+      "referenceCount": 0,
+      "requiredReferenceCount": 0,
+      "path": "skills/brand-logo-mockup",
+      "updatedAt": "2026-12-03T05:43:49.123Z"
+    },
+    {
+      "slug": "interior-room-designer",
+      "category": "design",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Interior Room Designer",
+        "zh-CN": "室内空房间风格设计",
+        "zh-TW": "室內空房間風格設計",
+        "ja": "インテリア・空室ホームステージング",
+        "ko": "인테리어 룸 스타일링 디자이너",
+        "es": "Diseñador de Interiores"
+      },
+      "description": {
+        "en": "Stage empty rooms or restyle interiors across 14 architectural and decor presets while preserving room geometry.",
+        "zh-CN": "保持原始空间结构不变，基于 14 种室内风格预设完成毛坯/空房软装与风格改造。",
+        "zh-TW": "保持原始空間結構不變，依據 14 種室內風格預設完成空房軟裝與風格改造。",
+        "ja": "元の間取りや構造を維持したまま、14 種の建築・インテリアプリセットで空室ステージングや模様替えを行います。",
+        "ko": "원래 공간 구조를 그대로 유지하면서 14가지 인테리어 프리셋으로 공실 스타일링과 리모델링 시안을 생성합니다.",
+        "es": "Amuebla habitaciones vacías o rediseña interiores con 14 estilos arquitectónicos preservando la geometría original."
+      },
+      "referenceCount": 1,
+      "requiredReferenceCount": 0,
+      "path": "skills/interior-room-designer",
+      "updatedAt": "2026-12-03T05:43:40.876Z"
+    },
+    {
+      "slug": "tshirt-prompt-production",
+      "category": "design",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "AI T-Shirt Design Maker",
+        "zh-CN": "AI T 恤图案设计",
+        "zh-TW": "AI T 恤圖案設計",
+        "ja": "AI T シャツグラフィック制作",
+        "ko": "AI 티셔츠 그래픽 디자인",
+        "es": "Diseñador de Estampados para Camisetas"
+      },
+      "description": {
+        "en": "Create print-ready graphic tee artwork and paired apparel mockup visuals for POD and streetwear brands.",
+        "zh-CN": "生成适合印花与 POD 电商的 T 恤图案设计及成对上身/平铺展示图。",
+        "zh-TW": "生成適合印花與 POD 電商的 T 恤圖案設計及成對上身/平鋪展示圖。",
+        "ja": "POD・ストリートブランド向けに、印刷対応の T シャツグラフィックと着用・平置きモックアップをペア生成します。",
+        "ko": "POD 및 스트리트 브랜드를 위한 프린트용 티셔츠 아트워크와 착용·플랫레이 목업을 세트로 제작합니다.",
+        "es": "Crea ilustraciones listas para imprimir en camisetas junto con mockups emparejados para marcas POD y streetwear."
+      },
+      "referenceCount": 1,
+      "requiredReferenceCount": 0,
+      "path": "skills/tshirt-prompt-production",
+      "updatedAt": "2026-12-03T05:41:42.230Z"
+    },
+    {
+      "slug": "suno-music-creator",
+      "category": "audio",
+      "featured": true,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "AI Music Creator",
+        "zh-CN": "AI 音乐创作",
+        "zh-TW": "AI 音樂創作",
+        "ja": "AI 音楽・BGM 制作",
+        "ko": "AI 음악 및 사운드트랙 제작",
+        "es": "Creador de Música con IA"
+      },
+      "description": {
+        "en": "Compose original songs, brand jingles, and background tracks with structured lyrics, genre tags, and Suno prompts.",
+        "zh-CN": "创作原创歌曲、品牌片头曲与视频配乐，提供结构化歌词、曲风标签与专业音频提示词。",
+        "zh-TW": "創作原創歌曲、品牌片頭曲與影片配樂，提供結構化歌詞、曲風標籤與專業音訊提示詞。",
+        "ja": "構造化された歌詞・ジャンルタグ・Suno 向けプロンプトで、オリジナル楽曲・ブランドジングル・動画 BGM を制作します。",
+        "ko": "구조화된 가사, 장르 태그, Suno 프롬프트를 활용해 오리지널 곡, 브랜드 징글, 영상 BGM을 작곡합니다.",
+        "es": "Compone canciones originales, jingles de marca y pistas de fondo con letras estructuradas, etiquetas de género y prompts para Suno."
+      },
+      "referenceCount": 0,
+      "requiredReferenceCount": 0,
+      "path": "skills/suno-music-creator",
+      "updatedAt": "2026-12-03T05:44:21.878Z"
+    },
+    {
+      "slug": "imastudio-real-estate-social",
+      "category": "content",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "Realtor Social Media Assistant",
+        "zh-CN": "房地产经纪人社媒助手",
+        "zh-TW": "房地产经纪人社媒助手",
+        "ja": "Realtor Social Media Assistant",
+        "ko": "Realtor Social Media Assistant",
+        "es": "Realtor Social Media Assistant"
+      },
+      "description": {
+        "en": "Turn listing details and real photos into short-video hooks, shot lists, posts, and DM replies. Not built for property valuation.",
+        "zh-CN": "适用于经纪人根据房源资料和实拍素材筛选短视频开场并编写分镜、帖文和私信回复；不适用于房产估价。",
+        "zh-TW": "适用于经纪人根据房源资料和实拍素材筛选短视频开场并编写分镜、帖文和私信回复；不适用于房产估价。",
+        "ja": "Turn listing details and real photos into short-video hooks, shot lists, posts, and DM replies. Not built for property valuation.",
+        "ko": "Turn listing details and real photos into short-video hooks, shot lists, posts, and DM replies. Not built for property valuation.",
+        "es": "Turn listing details and real photos into short-video hooks, shot lists, posts, and DM replies. Not built for property valuation."
+      },
+      "referenceCount": 0,
+      "requiredReferenceCount": 0,
+      "path": "skills/imastudio-real-estate-social",
+      "updatedAt": "2026-12-03T05:45:02.862Z"
+    },
+    {
+      "slug": "tvc-ai-director-universal",
+      "category": "content",
+      "featured": false,
+      "version": "v1",
+      "locale": "en",
+      "name": {
+        "en": "General Ad Director",
+        "zh-CN": "通用广告导演",
+        "zh-TW": "通用广告导演",
+        "ja": "General Ad Director",
+        "ko": "General Ad Director",
+        "es": "General Ad Director"
+      },
+      "description": {
+        "en": "Turns product photos or briefs into ad concepts, timecoded storyboards, and per-shot prompts for planning and review; meeting copy and pure generation use other flows.",
+        "zh-CN": "根据商品图或商品资料提供广告创意、带时间码的分镜和逐镜提示词，适用于广告策划和审片。普通会议文案和仅执行生成的任务适用其他流程。",
+        "zh-TW": "根据商品图或商品资料提供广告创意、带时间码的分镜和逐镜提示词，适用于广告策划和审片。普通会议文案和仅执行生成的任务适用其他流程。",
+        "ja": "Turns product photos or briefs into ad concepts, timecoded storyboards, and per-shot prompts for planning and review; meeting copy and pure generation use other flows.",
+        "ko": "Turns product photos or briefs into ad concepts, timecoded storyboards, and per-shot prompts for planning and review; meeting copy and pure generation use other flows.",
+        "es": "Turns product photos or briefs into ad concepts, timecoded storyboards, and per-shot prompts for planning and review; meeting copy and pure generation use other flows."
+      },
+      "referenceCount": 0,
+      "requiredReferenceCount": 0,
+      "path": "skills/tvc-ai-director-universal",
+      "updatedAt": "2026-12-03T05:41:57.094Z"
+    }
+  ]
+}
